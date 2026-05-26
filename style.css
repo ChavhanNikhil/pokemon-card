@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#2f2f2f;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+}
+
+.mainBox{
+    width:950px;
+    height:550px;
+    background:white;
+    border-radius:10px;
+    position:relative;
+    box-shadow:0px 5px 15px gray;
+}
+
+
+.leftPart{
+
+    width:620px;
+    height:100%;
+    background:#f7cb2f;
+
+    position:absolute;
+    left:0;
+    top:0;
+
+    border-radius:10px;
+}
+
+.logoImg{
+    width:120px;
+
+    position:absolute;
+    top:30px;
+    left:30px;
+}
+
+.genText{
+    position:absolute;
+    top:160px;
+    left:50px;
+
+    letter-spacing:5px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+h1{
+    position:absolute;
+    top:210px;
+    left:50px;
+
+    font-size:80px;
+}
+
+.info{
+
+    width:350px;
+
+    position:absolute;
+    left:50px;
+    top:330px;
+
+    line-height:28px;
+    color:#4f4f4f;
+}
+
+.bottomNum{
+    position:absolute;
+    left:50px;
+    bottom:80px;
+
+    display:flex;
+    align-items:center;
+}
+
+.smallLine{
+    width:60px;
+    height:3px;
+    background:black;
+
+    margin-right:20px;
+}
+
+.bgCircle{
+    width:140px;
+    height:140px;
+
+    border:12px solid rgba(0,0,0,0.05);
+
+    border-radius:50%;
+
+    position:absolute;
+
+    left:10px;
+    bottom:-25px;
+}
+
+.rightPart{
+
+    width:330px;
+    height:100%;
+
+    position:absolute;
+    right:0;
+    top:0;
+}
+
+.menuIcon{
+    font-size:35px;
+
+    position:absolute;
+    top:35px;
+    right:40px;
+}
+
+.pika{
+    width:430px;
+
+    position:absolute;
+    left:-120px;
+    top:120px;
+}
+
+.sideDots{
+
+    position:absolute;
+    right:35px;
+    top:220px;
+}
+
+.dot,
+.dot1{
+    width:10px;
+    height:10px;
+
+    border-radius:50%;
+    margin-top:15px;
+}
+
+.dot{
+    background:#e8c132;
+}
+
+.dot1{
+    background:black;
+}
